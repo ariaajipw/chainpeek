@@ -7,8 +7,6 @@ import { useWallet } from "@/context/WalletContext";
 export default function Home() {
   const { wallet } = useWallet();
 
-  console.log("wallet state:", wallet);
-
   return (
     <main className="min-h-screen bg-zinc-950 text-white">
       {/* Gradient Background */}
