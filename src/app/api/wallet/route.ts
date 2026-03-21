@@ -20,7 +20,7 @@ export async function GET(req: NextRequest) {
   }
 
   try {
-    const provider = new ethers.JsonRpcProvider("https://eth.llamarpc.com");
+    const provider = new ethers.JsonRpcProvider(process.env.ALCHEMY_RPC_URL);
 
     const balanceWei = await provider.getBalance(address);
     const balanceEth = ethers.formatEther(balanceWei);
